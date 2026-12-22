@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou Anthonio! 👋
 
-<!--
-**Anthonio-ultra/Anthonio-ultra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Atualmente, atuo no setor de Tecnologia da Informação da Ultra Atacadista, trabalhando com suporte, infraestrutura, automação e desenvolvimento de soluções empresariais.
 
-Here are some ideas to get you started:
+- 🔭 Atualmente estou desenvolvendo o Ultra-Tag, um sistema de gestão de armazém (WMS) integrado ao ERP WinThor.
+- 🌱 Estou aprofundando meus conhecimentos em Python, JavaScript, React, SQL e desenvolvimento Full Stack.
+- 🤔 Busco constantemente aprimorar meus conhecimentos em arquitetura de software, segurança e desenvolvimento de sistemas empresariais.
+- 📍 Brasil.
+- 
+## 🛠️ Tecnologias e ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
