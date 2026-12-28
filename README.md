@@ -1,11 +1,11 @@
-# Olá, eu sou Anthonio! 👋
+# Olá,
 
 💻 Atualmente, atuo no setor de Tecnologia da Informação da Ultra Atacadista, trabalhando com suporte, infraestrutura, automação e desenvolvimento de soluções empresariais.
 
-- 🔭 Atualmente estou desenvolvendo o Ultra-Tag, um sistema de gestão de armazém (WMS) integrado ao ERP WinThor.
-- 🌱 Estou aprofundando meus conhecimentos em Python, JavaScript, React, SQL e desenvolvimento Full Stack.
-- 🤔 Busco constantemente aprimorar meus conhecimentos em arquitetura de software, segurança e desenvolvimento de sistemas empresariais.
-- 📍 Brasil.
+- Atualmente estou desenvolvendo o Ultra-Tag, um sistema de gestão de armazém (WMS) integrado ao ERP WinThor.
+- Estou aprofundando meus conhecimentos em Python, JavaScript, React, SQL e desenvolvimento Full Stack.
+- Busco constantemente aprimorar meus conhecimentos em arquitetura de software, segurança e desenvolvimento de sistemas empresariais.
+- Brasil.
 - 
 ## 🛠️ Tecnologias e ferramentas
 
